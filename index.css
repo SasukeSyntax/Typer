@@ -9,3 +9,13 @@
     font-variation-settings: "GRAD" 0;
     font-style: normal;
 }
+
+body {
+
+    --prime-color: #E6EDF3;
+    --card: #161B22;
+
+
+    min-height: 100vh;
+    background-color: #0D1117;
+}
