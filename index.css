@@ -8,14 +8,63 @@
     font-weight: 400;
     font-variation-settings: "GRAD" 0;
     font-style: normal;
+
+    font-size: medium;
 }
 
 body {
 
-    --prime-color: #E6EDF3;
+    --prime-color: #e6edf3bc;
     --card: #161B22;
+    --accent: #838944;
 
 
     min-height: 100vh;
     background-color: #0D1117;
+    color: #E6EDF3;
+    padding: 30px 20px;
+
+    display: flex;
+    justify-content: center;
+}
+
+
+.container {
+    width: 100%;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+}
+
+.settings {
+    width: 90%;
+    padding: 30px;
+    border: 1px solid var(--prime-color);
+    border-radius: 50px;
+    background-color: var(--card);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.time-btn {
+
+    width: 50px;
+    aspect-ratio: 16/9;
+
+    border: 1px solid var(--prime-color);
+    border-radius: 7px;
+    padding: 5px;
+
+    margin-left: 10px;
+    background-color: #0D1117;
+    color: var(--prime-color);
+    cursor: pointer;
+
+    transition: 0.3s border ease;
+}
+
+.time-btn:hover {
+    border: 1px solid var(--accent);
 }
