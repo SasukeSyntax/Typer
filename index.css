@@ -16,7 +16,7 @@ body {
 
     --prime-color: #e6edf3bc;
     --card: #161B22;
-    --accent: #838944;
+    --border: #333437;
 
 
     min-height: 100vh;
@@ -39,7 +39,7 @@ body {
 .settings {
     width: 90%;
     padding: 30px;
-    border: 1px solid var(--prime-color);
+    border: 1px solid var(--border);
     border-radius: 50px;
     background-color: var(--card);
 
@@ -53,7 +53,7 @@ body {
     width: 50px;
     aspect-ratio: 16/9;
 
-    border: 1px solid var(--prime-color);
+    border: 1px solid var(--border);
     border-radius: 7px;
     padding: 5px;
 
@@ -66,5 +66,5 @@ body {
 }
 
 .time-btn:hover {
-    border: 1px solid var(--accent);
+    border: 1px solid var(--prime-color);
 }
