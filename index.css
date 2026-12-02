@@ -105,4 +105,30 @@ body {
     font-size: 30px;
     color: #64748b;
     text-align: center;
+    user-select: none;
+}
+
+.reset {
+    margin-top: 30px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.reset-btn {
+    padding: 10px 24px;
+    font-size: 20px;
+
+    border-radius: 50px;
+    border: 1px solid var(--border);
+    background-color: var(--card);
+
+    color: var(--prime-color);
+
+    transition: 0.3s backgroud-color ease;
+}
+
+.reset-btn:hover {
+    cursor: pointer;
+    background-color: #0D1117;
 }
