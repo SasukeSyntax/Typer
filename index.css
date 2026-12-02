@@ -23,21 +23,19 @@ body {
     background-color: #0D1117;
     color: #E6EDF3;
     padding: 30px 20px;
-
-    display: flex;
-    justify-content: center;
 }
 
 
 .container {
     width: 100%;
     display: flex;
+    flex-direction: column;
     align-items: start;
     justify-content: center;
 }
 
 .settings {
-    width: 90%;
+    width: 100%;
     padding: 30px;
     border: 1px solid var(--border);
     border-radius: 50px;
@@ -50,12 +48,12 @@ body {
 
 .time-btn {
 
-    width: 50px;
-    aspect-ratio: 16/9;
+    width: 60px;
+    aspect-ratio: 16/10;
 
     border: 1px solid var(--border);
-    border-radius: 7px;
-    padding: 5px;
+    border-radius: 20px;
+    padding: 7px;
 
     margin-left: 10px;
     background-color: #0D1117;
@@ -67,4 +65,44 @@ body {
 
 .time-btn:hover {
     border: 1px solid var(--prime-color);
+}
+
+.live-stats span {
+    margin-left: 10px;
+}
+
+.typing-box {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 50px;
+
+    padding: 30px;
+    height: 200px;
+    width: 100%;
+
+    margin-top: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+#text-display {
+    font-size: 24px;
+    line-height: 1.7;
+    color: #64748b;
+    user-select: none;
+    letter-spacing: 0.5px;
+}
+
+.focus-hint {
+    font-size: 30px;
+    color: #64748b;
+    text-align: center;
 }
