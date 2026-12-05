@@ -14,7 +14,7 @@
 
 body {
 
-    --prime-color: #e6edf3bc;
+    --prime-color: #e6edf3e3;
     --card: #161B22;
     --border: #333437;
 
@@ -69,6 +69,7 @@ body {
 
 .live-stats span {
     margin-left: 10px;
+    color: var(--prime-color);
 }
 
 .typing-box {
@@ -106,6 +107,7 @@ body {
     color: #64748b;
     text-align: center;
     user-select: none;
+    cursor: text;
 }
 
 .reset {
@@ -131,6 +133,7 @@ body {
 .reset-btn:hover {
     cursor: pointer;
     background-color: #0D1117;
+    border-color: var(--prime-color);
 }
 
 .stats-div {
@@ -144,10 +147,34 @@ body {
     width: 100%;
     height: 30vh;
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
+
+    color: var(--prime-color);
 }
 
-.stats-div.hidden {
+/* .stats-div.hidden {
     display: none;
+} */
+
+.stats-div h2 {
+    margin-bottom: 20px;
+    font-size: large;
+}
+
+.stat-grid {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+
+.label {
+    font-size: large;
+    color: white;
+}
+
+.value {
+    font-size: large;
+    color: yellow;
 }
