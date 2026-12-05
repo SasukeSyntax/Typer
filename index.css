@@ -120,6 +120,7 @@ body {
 .reset-btn {
     padding: 10px 24px;
     font-size: 20px;
+    margin-top: 20px;
 
     border-radius: 50px;
     border: 1px solid var(--border);
@@ -154,9 +155,9 @@ body {
     color: var(--prime-color);
 }
 
-/* .stats-div.hidden {
+.stats-div.hidden {
     display: none;
-} */
+}
 
 .stats-div h2 {
     margin-bottom: 20px;
