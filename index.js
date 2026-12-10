@@ -8,3 +8,19 @@ let passages = [
 ];
 
 
+let selectedDuration = 15;
+let timeLeft = 15;
+let timer = null;
+
+
+function setDuration(seconds) {
+    selectedDuration = seconds;
+
+    document.getElementById("time-15").classList.remove("active");
+    document.getElementById("time-30").classList.remove("active");
+    document.getElementById("time-60").classList.remove("active");
+
+    document.getElementById("time-" + seconds).classList.add("active");
+
+    document.getElementById("time").innerText = selectedDuration();
+}
