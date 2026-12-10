@@ -22,5 +22,7 @@ function setDuration(seconds) {
 
     document.getElementById("time-" + seconds).classList.add("active");
 
-    document.getElementById("time").innerText = selectedDuration();
+    document.getElementById("time").innerText = selectedDuration;
 }
+
+
